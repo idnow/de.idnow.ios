@@ -1,5 +1,12 @@
 ## Changelog
 
+### 9.7.17 & eID 3.5.8
+#### VideoIdent
+- Fixed a small issue with the document signing flow
+- Stability improvements and bugfixes
+#### eID
+**Important:** this release reaises the minimum supported Authada Authentication Library version to 1.4.1. Please contact your CS manager before upgrading.
+
 ### 9.7.16 & eID 3.5.7
 **Important:** this release reaises the minimum iOS target to iOS 15 to comply with XCode 27 requirements
 #### VideoIdent
