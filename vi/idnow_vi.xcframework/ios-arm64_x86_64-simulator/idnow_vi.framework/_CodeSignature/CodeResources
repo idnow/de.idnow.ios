@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/IDnowAppearance.h</key>
 		<data>
-		GNle30fR/Ikjxe9RB08Oez5rb3E=
+		bTQBV4Ydakh1y+zzr/wn8sIAslg=
 		</data>
 		<key>Headers/IDnowCertificateProvider.h</key>
 		<data>
@@ -43,6 +43,14 @@
 		<key>Headers/idnow_vi.h</key>
 		<data>
 		yBYIrUOeujpSPGr/CbXVOTeS4yE=
+		</data>
+		<key>IDnowFonts.bundle/RedHatDisplay-Bold.otf</key>
+		<data>
+		eSbQzRXmTBRyYxCs1DS5yvZMY/c=
+		</data>
+		<key>IDnowFonts.bundle/RedHatDisplay-Medium.otf</key>
+		<data>
+		fgw6LzI2q0LWexUPolwWTD8FgV4=
 		</data>
 		<key>IDnowImages.bundle/animate-agentsBusy.json</key>
 		<data>
@@ -3952,15 +3960,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		RANmigScsdC33gpFF8Iu7/fS5ow=
+		bStaDDZIUsBRrJRDsMd6egOpqAo=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		jZ+Xqu/Jum27PWR73zvYmVeNSJg=
+		j9pigSK+kWqdZApbBoXbntcg8jM=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		zOLd4qvqizoNOwqayZNfCI+Yg0U=
+		ViW19RDQv0ASu7WeBq7HaV9aSXc=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -3968,19 +3976,19 @@
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XfrG4K6P8FP5Sm229RW3736N7s0=
+		OsBssxZ9vDTDRCSNsQgiw7Tfbhg=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		9K6e0F+PlYZKYKhsynPstExYbBo=
+		Li4UtqbLn0c1xVIsYpzz6Vf5OfM=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		XfrG4K6P8FP5Sm229RW3736N7s0=
+		OsBssxZ9vDTDRCSNsQgiw7Tfbhg=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wuoW9OIOiscIwBGEZSlST7NWy/E=
+		wDQIbK04WxJIOYXeN15iAcZmu/8=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -3988,19 +3996,19 @@
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		w01mcc8Fd67+X7e3VoXFHVbeo6U=
+		Jw3/BYJjns3egupwhGafJMthrZY=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Rq9R+8PuFCxI0x9nJpngwE3eq40=
+		sS8HYARuf9z/WoKoNkzLZ9P2egE=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		w01mcc8Fd67+X7e3VoXFHVbeo6U=
+		Jw3/BYJjns3egupwhGafJMthrZY=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		14zc2/NQGHo+x6LsbSf0xF0C80E=
+		URxU+iQN7rk80QyJeWal8AQfH6U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -4012,11 +4020,11 @@
 		</data>
 		<key>idnow_vi_dynamic_config-Debug.xcconfig</key>
 		<data>
-		QGbTWA/EzxwbvQ8KqbvWR1B7Ifs=
+		/4dibfwgzcjCXbA6VOTKJE08gUU=
 		</data>
 		<key>idnow_vi_dynamic_config-Release.xcconfig</key>
 		<data>
-		pdaYps+0U3tF/E2v5VOrLv16K7s=
+		4WA36DreG+3Ln7p6xfgTka6/FZ0=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -4039,7 +4047,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			o5+b8XWAYWyFsK7TZgpgdUJNMLVjRng2Wwqa2vsEmdw=
+			FT17PsvSsthd4jjUCs2z8AOir3Sr4EyXuLTwnRK1Y2Q=
 			</data>
 		</dict>
 		<key>Headers/IDnowCertificateProvider.h</key>
@@ -4089,6 +4097,20 @@
 			<key>hash2</key>
 			<data>
 			J7kKSO1QMW1VHLKNHxbibAJWRT2BdJXP7ygGk/QCjvM=
+			</data>
+		</dict>
+		<key>IDnowFonts.bundle/RedHatDisplay-Bold.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n2ngnAxRsiQynpO/E+/AuGkugAfN6HDacFTczTsQv+I=
+			</data>
+		</dict>
+		<key>IDnowFonts.bundle/RedHatDisplay-Medium.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Cxwb/kc6hXDzsa9SYIWY50OUBF8LW5tKwY2sWpX0w8A=
 			</data>
 		</dict>
 		<key>IDnowImages.bundle/animate-agentsBusy.json</key>
@@ -10809,14 +10831,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QUH0q6o7jhVparf0JXdyUaZmaFO8ySwaOd5+iy1cOgI=
+			L6r7VADtKoX8ykPezGX3KY9kg9g19ZNF/WtW2q2BC9o=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JPwaBUaL54jDJajOS2BYusdjomEVXVJZEgh+xvEFKwg=
+			t2nY+VXCJx3NbkgwKc4lQth66Arp9XGRTe0pz1Apt6c=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -10830,28 +10852,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ra4WyAOS4tQnKSyZuHGY5Cy7owVM3l+N6N06at9xg5Y=
+			WtG0TRqnT/mC/4cfrQUBDayCcy1dBqbrjlwQvUQG6Ck=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xVtP6kk8yuz94hqBn457a9wD0dNEiJervXX15+7rX/c=
+			vezWFMOXrC7aGxTM8wPnOKA/p982DmVCtrz7LAeQ7/Q=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ra4WyAOS4tQnKSyZuHGY5Cy7owVM3l+N6N06at9xg5Y=
+			WtG0TRqnT/mC/4cfrQUBDayCcy1dBqbrjlwQvUQG6Ck=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SX3az9zyNf9WJtv8VvFvZ8DnU3pG+MlzquBq3jHGELU=
+			F83eyqt6sEm2U8nSKXwhp62Kayfr26WQNsJVi5VbWPA=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -10865,28 +10887,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VWwvYcUp/9j5+XBe7TN0D7sbNAY2gznAJWLwFz49t5o=
+			2pZWKdy3kmfzlB9zZdgAbfDhp26k1Eg1cM3tLoJig90=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9YFwhSbb/iglt9xMv+ubDNncyiui/Ii26T+P3LCb4XU=
+			zMfcS+/7Ih85DCiOt6uTdSoOQ0NPVNyFKgjVthE850Y=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VWwvYcUp/9j5+XBe7TN0D7sbNAY2gznAJWLwFz49t5o=
+			2pZWKdy3kmfzlB9zZdgAbfDhp26k1Eg1cM3tLoJig90=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nEWgers6kEZE2Vp6kyLcS5X7gQo8wsFhT7GYeGbZEt8=
+			/QG6HLLkvGEA43cv0WptHEN1J/R7jf4LT9zkjF8k/ck=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -10907,14 +10929,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KN49UysedjSqE08mBFlrwvN7q/dlvJF0EfxR7w8ryL8=
+			/oCeQlMna3ymI2CZ8VE6uEABsNw/e54EjiSl2uYo+3Q=
 			</data>
 		</dict>
 		<key>idnow_vi_dynamic_config-Release.xcconfig</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7KOuFPRztArM1ttvoDP3R66wSK9oUSOQHRMRhzuz/oY=
+			IW/p5PcLYt7rYGoQ6N3CoLcfY8GGz+esaQDhYASeuI0=
 			</data>
 		</dict>
 	</dict>
